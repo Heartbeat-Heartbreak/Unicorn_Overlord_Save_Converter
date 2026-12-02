@@ -35,7 +35,7 @@
 
 ## Unicorn Overlord Save Converter (NS ⇄ PS4)
 
-A save converter for *Unicorn Overlord* that converts saves between the Switch and PS4 versions in both directions.
+A save converter for *Unicorn Overlord* that converts saves between the Switch and PS4 versions.
 
 ### Usage
 
